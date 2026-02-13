@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 270 300">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: #122e66;
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-4 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-5 {
+        fill: url(#linear-gradient-4);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="0" y1="150" x2="60" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#193884"/>
+      <stop offset=".05" stop-color="#385497"/>
+      <stop offset=".12" stop-color="#667db3"/>
+      <stop offset=".2" stop-color="#8b9fca"/>
+      <stop offset=".28" stop-color="#a8badc"/>
+      <stop offset=".35" stop-color="#bdcce9"/>
+      <stop offset=".43" stop-color="#c9d8f1"/>
+      <stop offset=".5" stop-color="#cedcf4"/>
+      <stop offset=".57" stop-color="#c9d8f1"/>
+      <stop offset=".65" stop-color="#bdcce9"/>
+      <stop offset=".72" stop-color="#a8badc"/>
+      <stop offset=".8" stop-color="#8b9fca"/>
+      <stop offset=".88" stop-color="#667db3"/>
+      <stop offset=".95" stop-color="#385497"/>
+      <stop offset="1" stop-color="#193884"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="70" x2="130" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-3" x1="140" x2="200" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-4" x1="210" x2="270" xlink:href="#linear-gradient"/>
+  </defs>
+  <rect class="cls-1" x="0" width="60" height="300" rx="25" ry="25"/>
+  <g>
+    <rect class="cls-2" x="28.07" y="18.5" width="3.86" height="38.57" transform="translate(-17.93 32.28) rotate(-45)"/>
+    <rect class="cls-2" x="10.72" y="35.85" width="38.57" height="3.86" transform="translate(-17.93 32.28) rotate(-45)"/>
+  </g>
+  <g>
+    <rect class="cls-2" x="28.07" y="243.5" width="3.86" height="38.57" transform="translate(-177.03 98.18) rotate(-45)"/>
+    <rect class="cls-2" x="10.72" y="260.85" width="38.57" height="3.86" transform="translate(-177.03 98.18) rotate(-45)"/>
+  </g>
+  <g>
+    <rect class="cls-2" x="28.07" y="168.5" width="3.86" height="38.57" transform="translate(-124 76.21) rotate(-45)"/>
+    <rect class="cls-2" x="10.72" y="185.85" width="38.57" height="3.86" transform="translate(-124 76.21) rotate(-45)"/>
+  </g>
+  <g>
+    <rect class="cls-2" x="28.07" y="93.5" width="3.86" height="38.57" transform="translate(-70.96 54.25) rotate(-45)"/>
+    <rect class="cls-2" x="10.72" y="110.85" width="38.57" height="3.86" transform="translate(-70.96 54.25) rotate(-45)"/>
+  </g>
+  <rect class="cls-3" x="70" width="60" height="300" rx="25" ry="25"/>
+  <g>
+    <rect class="cls-2" x="98.07" y="18.5" width="3.86" height="38.57" transform="translate(2.57 81.78) rotate(-45)"/>
+    <rect class="cls-2" x="80.72" y="35.85" width="38.57" height="3.86" transform="translate(2.57 81.78) rotate(-45)"/>
+  </g>
+  <g>
+    <rect class="cls-2" x="98.07" y="243.5" width="3.86" height="38.57" transform="translate(-156.53 147.68) rotate(-45)"/>
+    <rect class="cls-2" x="80.72" y="260.85" width="38.57" height="3.86" transform="translate(-156.53 147.68) rotate(-45)"/>
+  </g>
+  <g>
+    <rect class="cls-2" x="98.07" y="168.5" width="3.86" height="38.57" transform="translate(-103.49 125.71) rotate(-45)"/>
+    <rect class="cls-2" x="80.72" y="185.85" width="38.57" height="3.86" transform="translate(-103.49 125.71) rotate(-45)"/>
+  </g>
+  <g>
+    <rect class="cls-2" x="98.07" y="93.5" width="3.86" height="38.57" transform="translate(-50.46 103.74) rotate(-45)"/>
+    <rect class="cls-2" x="80.72" y="110.85" width="38.57" height="3.86" transform="translate(-50.46 103.74) rotate(-45)"/>
+  </g>
+  <rect class="cls-4" x="140" width="60" height="300" rx="25" ry="25"/>
+  <g>
+    <rect class="cls-2" x="168.07" y="18.5" width="3.86" height="38.57" transform="translate(23.08 131.27) rotate(-45)"/>
+    <rect class="cls-2" x="150.72" y="35.85" width="38.57" height="3.86" transform="translate(23.08 131.27) rotate(-45)"/>
+  </g>
+  <g>
+    <rect class="cls-2" x="168.07" y="243.5" width="3.86" height="38.57" transform="translate(-136.02 197.18) rotate(-45)"/>
+    <rect class="cls-2" x="150.72" y="260.85" width="38.57" height="3.86" transform="translate(-136.02 197.18) rotate(-45)"/>
+  </g>
+  <g>
+    <rect class="cls-2" x="168.07" y="168.5" width="3.86" height="38.57" transform="translate(-82.99 175.21) rotate(-45)"/>
+    <rect class="cls-2" x="150.72" y="185.85" width="38.57" height="3.86" transform="translate(-82.99 175.21) rotate(-45)"/>
+  </g>
+  <g>
+    <rect class="cls-2" x="168.07" y="93.5" width="3.86" height="38.57" transform="translate(-29.96 153.24) rotate(-45)"/>
+    <rect class="cls-2" x="150.72" y="110.85" width="38.57" height="3.86" transform="translate(-29.96 153.24) rotate(-45)"/>
+  </g>
+  <rect class="cls-5" x="210" width="60" height="300" rx="25" ry="25"/>
+</svg>
